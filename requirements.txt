@@ -1,0 +1,9 @@
+chess==1.11.2
+numpy==2.2.6
+pandas==2.3.3
+python-chess==1.999
+python-dateutil==2.9.0.post0
+pytz==2025.2
+six==1.17.0
+tqdm==4.67.3
+tzdata==2025.3
